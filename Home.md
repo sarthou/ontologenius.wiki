@@ -15,3 +15,5 @@ With this project, I want to relax the standardization of ontologies to keep onl
 - Do not worry, there are only a few changes.
 ```
 With these changes and with a local and more powerful reasoner, the ultimate goal is to query ontologies in minimal time and only with information about you.
+
+[installation](https://github.com/sarthou/ontologenius/wiki/Installation#installation)
