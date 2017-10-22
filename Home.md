@@ -3,7 +3,8 @@
 Ontologenius is a project that aims to read ontologies and link them together to allow you to interoperate them.
 
 ```
-- Okay, your project is nice but there is already a standardization in this area and there is a lot of language that can interoperate with ontologies ...
+- Okay, your project is nice but there is already a standardization in this area 
+  and there is a lot of language that can interoperate with ontologies ...
 - Yes I know but my project is different! I will explain to you ...
 ```
 
