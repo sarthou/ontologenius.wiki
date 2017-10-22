@@ -1,4 +1,4 @@
-# <img src="logo/ontologenius.png" width="150"> ontolo**G**enius
+# <img src="https://raw.githubusercontent.com/sarthou/ontologenius/master/logo/ontologenius.png" width="150"> ontolo**G**enius
 
 Ontologenius is a project that aims to read ontologies and link them together to allow you to interoperate them.
 
