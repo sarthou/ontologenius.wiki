@@ -1,3 +1,41 @@
+Ontologenius allow you to load several ontologies files (in owl format) from your computer or from internet and will linked them together. 
+
+Attention, to allow you to have a better control on your files, it will not automatically load ontologies related to yours. This may be a bit of a hassle the first time because you will have to list all the files you need but this will allow you to use only the ontologies you really need for the package to be faster to meet your requests. 
+
 ## Load at launch
 
+In the Ontologenius package, you can find an **ontologenius.launch** file in the **launch** folder.
+In this file, you have the **files** argument like this:
+```
+<arg name="files" default="
+  $(find ontologenius)/files/attribute.owl
+  $(find ontologenius)/files/measure.owl
+  $(find ontologenius)/files/property.owl
+  $(find ontologenius)/files/positionProperty.owl
+  "/>
+```
+
+You can edit this file and add your own files, or you can create a new launcher that overwrites the default arguments.
+
+> For better portability, we suggest you add your onlogogies files in a package. With the technique, you can simply make `$(find A_PACKAGE)` to locate the folder.
+
 ## Add ontologies with ROS service
+
+The ontologenius allows to load several ontologies through files on your computer or from internet.
+This node is able to load different ontologies and link them automatically.
+
+- Add the ontologies from internet:
+```sh
+$ rosservice call /ontoloGenius/actions "{param: 'https://raw.githubusercontent.com/sarthou/ontologenius/master/files/attribute.owl', action: 'add' }"
+```
+
+- When you have loaded all the desired ontologies, you must close it to link all the entities:
+```sh
+$ rosservice call /ontoloGenius/actions "{param: '', action: 'close'}"
+```
+
+- If you want to erase everything you have previously loaded, call:
+```sh
+$ rosservice call /ontoloGenius/actions "{param: '', action: 'reset'}"
+```
+> The action will erase ALL ontologies, even those loaded at the launch of the program.
