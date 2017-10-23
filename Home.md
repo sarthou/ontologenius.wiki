@@ -18,4 +18,6 @@ With these changes and with a local and more powerful reasoner, the ultimate goa
 
 [**1. Installation**](https://github.com/sarthou/ontologenius/wiki/Installation#installation)
 
-[**2. Create yours ontologies**](https://github.com/sarthou/ontologenius/wiki/Create-ontology)
+[**2. Create ontology**](https://github.com/sarthou/ontologenius/wiki/Create-ontology)
+
+[**3. Load ontology**](https://github.com/sarthou/ontologenius/wiki/Load-ontology)
