@@ -22,3 +22,6 @@ $ python setup.py install --prefix=~/catkin_ws/devel
 
 ```sh
 $ mkdir ~/catkin_ws/devel/lib/python2.7/site-packages
+```
+
+[**<- Back home**](https://github.com/sarthou/ontologenius/wiki)
