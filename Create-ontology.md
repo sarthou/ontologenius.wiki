@@ -2,13 +2,38 @@
 
 # Edit yours ontologies
 
+The ontologies must be in OWL format.
+
 To edit your ontologies, we offer [protégé](https://protege.stanford.edu/) software.
 
 When editing ontologies, you often refer to others with a prefix or URL. Ontologenius **will not pay attention** to this. It only works with the words that make up your ontologies. Because of this, you will see it later, ontologenius will not automatically load the ontologies you refer to, so keep all the ontologies and URLs you want to use.
 
 In conclusion, when editing a new ontology, do not pay too much attention to prefixes as they will not be used although they are very useful for editing software.
 
-# Support
+# what is supported
+
+We have chosen not to support all the features of standard ontologies to keep only those that are essential.
+
+> Whenever you find `http://www.semanticweb.org/attribute#` you can put any prefix as long as the `# 'symbol is present before the word you want to describe
+
+### Class
+
+Class and subClassOf are supported in this format : 
+```
+<owl:Class rdf:about="http://www.semanticweb.org/attribute#man">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/attribute#human"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/attribute#male"/>
+</owl:Class>
+```
+
+### Property
+
+ObjectProperty and subPropertyOf are supported in this format : 
+```
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/positionProperty#isAt">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/positionProperty#isPositioned"/>
+</owl:ObjectProperty>
+```
 
 # What is different
 
