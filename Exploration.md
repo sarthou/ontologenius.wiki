@@ -62,3 +62,5 @@ $ rosservice call /ontoloGenius/property "{param: 'isInArea', action: 'getDomain
 $ rosservice call /ontoloGenius/property "{param: 'isInArea', action: 'getRange'}"
 ```
 > result => area indoorArea outdoorArea 
+
+[**<- Back home**](https://github.com/sarthou/ontologenius/wiki)
