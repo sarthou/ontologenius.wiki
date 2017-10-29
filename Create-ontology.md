@@ -35,6 +35,25 @@ ObjectProperty and subPropertyOf are supported in this format :
 </owl:ObjectProperty>
 ```
 
+### Distjonction
+
+disjointWith is supported in class and property with this format : 
+```
+<owl:Class rdf:about="http://www.semanticweb.org/attribute#animate">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/attribute#inanimate"/>
+</owl:Class>
+```
+
+### Label and language
+
+Labels are used for translation or to write a sentence instead of a single word.
+```
+<owl:Class rdf:about="http://www.semanticweb.org/srth/ontologies/toaster/attribute#area">
+        <rdfs:label xml:lang="fr">zone</rdfs:label>
+</owl:Class>
+```
+> Warning, labels without language are not taken into account!
+
 # What is different
 
 [**<- Back home**](https://github.com/sarthou/ontologenius/wiki)
