@@ -1,4 +1,4 @@
-You can do a **class** or **property** exploration to check which has been loaded and perform a quick debug.
+You can do a [**class**](https://github.com/sarthou/ontologenius/wiki/Exploration#class-exploration) or [**property**](https://github.com/sarthou/ontologenius/wiki/Exploration#property-exploration) exploration to check which has been loaded and perform a quick debug.
 You can also use it in your code for basic reasoning.
 
 ## Class exploration
