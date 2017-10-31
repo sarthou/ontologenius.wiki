@@ -1,4 +1,10 @@
+[- Edit yours ontologies](https://github.com/sarthou/ontologenius/wiki/Create-ontology#edit-yours-ontologies)
+[- what is supported](https://github.com/sarthou/ontologenius/wiki/Create-ontology#what-is-supported)
+[- What is not supported](https://github.com/sarthou/ontologenius/wiki/Create-ontology#what-is-not-supported)
+[- What is different](https://github.com/sarthou/ontologenius/wiki/Create-ontology#what-is-different)
+[**<- Back home**](https://github.com/sarthou/ontologenius/wiki)
 
+___
 
 # Edit yours ontologies
 
