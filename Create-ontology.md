@@ -64,6 +64,16 @@ Labels are used for translation or to write a sentence instead of a single word.
 ```
 > Warning, labels without language are not taken into account!
 
+# What is not supported
+
+### Comments and seeAlso
+
+The comments and seeAlso are very good practice for you but they will not be taken into account by ontoloGenius.
+```
+<rdfs:comment>vitality describe if an entity is alive or not</rdfs:comment>
+<rdfs:seeAlso>entity</rdfs:seeAlso>
+```
+
 # What is different
 
 [**<- Back home**](https://github.com/sarthou/ontologenius/wiki)
