@@ -43,7 +43,17 @@ disjointWith is supported in class and property with this format :
         <owl:disjointWith rdf:resource="http://www.semanticweb.org/attribute#inanimate"/>
 </owl:Class>
 ```
-
+You can also use the following format for group of distjonction:
+```
+ <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/attribute#animal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/attribute#human"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/attribute#robot"/>
+        </owl:members>
+</rdf:Description>
+```
 ### Label and language
 
 Labels are used for translation or to write a sentence instead of a single word.
