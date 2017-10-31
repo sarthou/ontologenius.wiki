@@ -1,3 +1,4 @@
+[**OntoloGenius**](https://github.com/sarthou/ontologenius/wiki#-ontologenius)
 
 [**1. Installation**](https://github.com/sarthou/ontologenius/wiki/Installation#installation)
 
