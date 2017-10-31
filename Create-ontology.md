@@ -64,6 +64,25 @@ Labels are used for translation or to write a sentence instead of a single word.
 ```
 > Warning, labels without language are not taken into account!
 
+### Domain and range
+
+Domain and Range are supported in this format for properties : 
+```
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/positionProperty#isBehind">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/attribute#entity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/attribute#area"/>
+</owl:ObjectProperty>
+```
+
+### Inverse
+
+inverseOf is supported in properties with this format : 
+```
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/positionProperty#isBehind">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/positionProperty#isFront"/>
+</owl:ObjectProperty>
+```
+
 # What is not supported
 
 ### Comments and seeAlso
