@@ -89,6 +89,25 @@ inverseOf is supported in properties with this format :
 </owl:ObjectProperty>
 ```
 
+### Properties of properties
+
+Following properties of properties are supported :  
+- SymmetricProperty  
+- AsymmetricProperty  
+- TransitiveProperty  
+- FunctionalProperty  
+- InverseFunctionalProperty  
+- IrreflexiveProperty  
+- ReflexiveProperty  
+
+You can write it with this format ; 
+```
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/positionProperty#isBehind">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+</owl:ObjectProperty>
+```
+
 # What is not supported
 
 ### Comments and seeAlso
