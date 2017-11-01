@@ -2,7 +2,7 @@ Ontologenius allow you to load several ontologies files (in owl format) from you
 
 Attention, to allow you to have a better control on your files, it will not automatically load ontologies related to yours. This may be a bit of a hassle the first time because you will have to list all the files you need but this will allow you to use only the ontologies you really need for the package to be faster to meet your requests. 
 
-## Load at launch
+### Load at launch
 
 In the Ontologenius package, you can find an **ontologenius.launch** file in the **launch** folder.
 In this file, you have the **files** argument like this:
@@ -19,7 +19,7 @@ You can edit this file and add your own files, or you can create a new launcher 
 
 > For better portability, we suggest you add your onlogogies files in a package. With the technique, you can simply make `$(find A_PACKAGE)` to locate the folder.
 
-## Add ontologies with ROS service
+### Add ontologies with ROS service
 
 The ontologenius allows to load several ontologies through files on your computer or from internet.
 This node is able to load different ontologies and link them automatically.
@@ -39,3 +39,32 @@ $ rosservice call /ontoloGenius/actions "{param: '', action: 'close'}"
 $ rosservice call /ontoloGenius/actions "{param: '', action: 'reset'}"
 ```
 > The action will erase ALL ontologies, even those loaded at the launch of the program.
+
+### After loading
+
+Once you have loaded an ontology, you should see a tree like this one: 
+```
+/home/osboxes/LAAS/catkin_ws/src/ontologenius/files/property.owl
+************************************
++ sub       | > domain  | @ language
+- disjoint  | < range   |
+/ inverse   | * type    |
+************************************
+├── Class
+│   ├──absolute
+│   │   ├── +reference
+│   │   ├── -relative
+│   │   ├── @fr : absolu
+│   ├──property
+│   │   ├── @fr : propriété
+│   ├──reference
+│   │   ├── +property
+│   │   ├── @fr : référence
+│   ├──relative
+│   │   ├── +reference
+│   │   ├── @fr : relatif
+├── Individuals
+├── Description
+├── Property
+└── 4 readed ! -------------------- 
+```
