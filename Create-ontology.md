@@ -120,4 +120,8 @@ The comments and seeAlso are very good practice for you but they will not be tak
 
 # What is different
 
+### Domain and Range
+
+Normally, when you place multiple words as domain or range, a **logical AND** is applied. For ontoloGenius, it is a **logical OR** that is applied. Indeed, if you need a logical and, you can do it by creating a new class.
+
 [**<- Back home**](https://github.com/sarthou/ontologenius/wiki)
