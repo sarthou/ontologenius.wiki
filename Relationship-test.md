@@ -1,6 +1,6 @@
 Ontologenius makes it possible to test the relationship between classes
 
-#### Syntax
+### Syntax
 
 Symbol          | Meaning
 -------------   | -------------
@@ -15,7 +15,7 @@ _               | AND
 > Do not use _ or - in your class and individual names  
 > prefer this notation: myClassName  
 
-#### Create questions
+### Create questions
 
 - The main subject is on the left:  
 If we write: ***man==entity***, this means that we want to know if a *man* is an *entity*.  
@@ -48,3 +48,11 @@ Now, you can create complex queries by combining the different symbols: ***red_c
 
 - All these examples are shown with an equality test, but you can also use an inequality test: ***object!=robot***
 > /:exclamation:\\ test ***object!=robot*** is different than testing ***object==!robot*** !!!!!
+
+### Send a question
+
+To send a question, just put it in the stock service like this:  
+```sh
+$ rosservice call /ontoloGenius/actions "{param: 'blue_box|red_cube==alive', action: 'test'}"
+```
+The service will return the answer as *true* or *false*.
