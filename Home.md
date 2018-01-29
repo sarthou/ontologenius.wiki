@@ -23,3 +23,5 @@ With these changes and with a local and more powerful reasoner, the ultimate goa
 [**3. Load ontology**](https://github.com/sarthou/ontologenius/wiki/Load-ontology)
 
 [**4. Exploration**](https://github.com/sarthou/ontologenius/wiki/Exploration)
+
+[**5. Programming**](https://github.com/sarthou/ontologenius/wiki/Programming)
