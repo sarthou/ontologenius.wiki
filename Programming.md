@@ -8,14 +8,14 @@ The ultimate goal of this language is to make you able to write codes whose resu
 var::search = shoes;
 var::shop = sell(var::search);
 
-var::shop =if(var::shop.isOpen() != ont::null);
+var::shop =if(var::shop.isOpen() != ont::null());
 
-if(var::shop != ont::null)
+if(var::shop != ont::null())
 {
     ont::print("You can find shoes here : " + var::shop);
     return var::shop;
 }
 else
     ont::print("No shoe is open");
-return ont::null;
+return ont::null();
 ```
