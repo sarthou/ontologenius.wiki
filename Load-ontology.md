@@ -103,3 +103,5 @@ After the verification is done, and only after that, all the individuals will be
 ├── Description
 └── 8 readed ! 
 ```
+
+> Note that any new word used in an individual description and unknown by the system will be considered a new individual
