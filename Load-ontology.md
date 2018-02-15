@@ -44,7 +44,7 @@ $ rosservice call /ontoloGenius/actions "{param: '', action: 'reset'}"
 
 Once you have loaded an ontology, you should see a tree like this one: 
 ```
-/home/osboxes/LAAS/catkin_ws/src/ontologenius/files/property.owl
+/folder/property.owl
 ************************************
 + sub       | > domain  | @ language
 - disjoint  | < range   |
@@ -63,8 +63,43 @@ Once you have loaded an ontology, you should see a tree like this one:
 │   ├──relative
 │   │   ├── +reference
 │   │   ├── @fr : relatif
-├── Individuals
 ├── Description
 ├── Property
 └── 4 readed ! -------------------- 
+```
+
+Once you have closed your ontology, ontoloGenius will check the global ontology for errors.
+if Every things is good, you should see the two lines above : 
+```
+Class analyse succeed
+Property analyse succeed
+```
+
+Otherwise, ontoloGenius will try to tell you the origin of the problems.
+
+After the verification is done, and only after that, all the individuals will be loaded from all the files and URIs that you used before.
+```
+************************************
++ sub        | = same
+^ related    | @ language
+************************************
+/folder/property.owl
+├── Individuals
+│   ├──blueCube
+│   │   ├── +blue
+│   │   ├── +cube
+│   │   ├── +isOn
+│   │   ├── ^redCube
+│   ├──cube1
+│   │   ├── +cube
+│   │   ├── =greenCube
+│   ├──greenCube
+│   │   ├── +cube
+│   │   ├── +isOn
+│   │   ├── ^blueCube
+│   ├──redCube
+│   │   ├── +cube
+│   │   ├── +red
+├── Description
+└── 8 readed ! 
 ```
