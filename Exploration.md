@@ -69,6 +69,10 @@ $ rosservice call /ontoloGenius/property "{param: 'isInArea', action: 'getRange'
 
 Ontologenius allow a multi-directonnal individual exploration throw the service `/ontoloGenius/individual`.
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/sarthou/ontologenius/master/img/individuals_accessors.png" width="350">
+</p>
+
 - ***getSame*** will give you all the individuals that are defined as being identical to the one given in the parameter
 ```sh
 $ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getSame'}"
