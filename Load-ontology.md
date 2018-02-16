@@ -91,16 +91,17 @@ After the verification is done, and only after that, all the individuals will be
 │   │   ├── +isOn
 │   │   ├── ^redCube
 │   ├──cube1
-│   │   ├── +cube
 │   │   ├── =greenCube
 │   ├──greenCube
 │   │   ├── +cube
 │   │   ├── +isOn
 │   │   ├── ^blueCube
+│   │   ├── +green
 │   ├──redCube
 │   │   ├── +cube
 │   │   ├── +red
 ├── Description
+
 └── 8 readed ! 
 ```
 
