@@ -79,6 +79,12 @@ $ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getSame'}"
 ```
 > result => cube1 greenCube 
 
+- ***getDistincts*** will give you all the defined individuals as being distinct from the one given in the parameter (will come in 0.0.4)
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'blueCube', action: 'getDistincts'}"
+```
+> result => cube1 greenCube 
+
 - ***getRelationFrom*** will give you all the properties applied to the individual given in the parameter
 ```sh
 $ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getRelationFrom'}"
