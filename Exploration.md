@@ -1,4 +1,4 @@
-You can do a [**class**](https://github.com/sarthou/ontologenius/wiki/Exploration#class-exploration) or [**property**](https://github.com/sarthou/ontologenius/wiki/Exploration#property-exploration) exploration to check which has been loaded and perform a quick debug.
+You can do a [**class**](https://github.com/sarthou/ontologenius/wiki/Exploration#class-exploration), [**property**](https://github.com/sarthou/ontologenius/wiki/Exploration#property-exploration) or [**individual**](https://github.com/sarthou/ontologenius/wiki/Exploration#individual-exploration) exploration to check which has been loaded and perform a quick debug.
 You can also use it in your code for basic reasoning.
 
 ## Class exploration
@@ -62,5 +62,57 @@ $ rosservice call /ontoloGenius/property "{param: 'isInArea', action: 'getDomain
 $ rosservice call /ontoloGenius/property "{param: 'isInArea', action: 'getRange'}"
 ```
 > result => area indoorArea outdoorArea 
+
+## Individual exploration
+
+Ontologenius allow a multi-directonnal individual exploration throw the service `/ontoloGenius/individual`.
+
+- ***getSame*** will give you all the individuals that are defined as being identical to the one given in the parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getSame'}"
+```
+> result => cube1 greenCube 
+
+- ***getRelationFrom*** will give you all the properties applied to the individual given in the parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getRelationFrom'}"
+```
+> result => isOn
+
+- ***getRelatedFrom*** will give you all the individuals possessing the property given in the parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'isOn', action: 'getRelatedFrom'}"
+```
+> result => blueCube greenCube 
+
+- ***getRelationOn*** will give you all the properties going to the given individual in the parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'blueCube', action: 'getRelationOn'}"
+```
+> result => isOn
+
+- ***getRelatedOn*** will give you all the individuals pointed to by the property given in the parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'isOn', action: 'getRelatedOn'}"
+```
+> result => blueCube redCube
+
+- ***getRelationWith*** will give you all the individuals pointed by a property applied to the given individual in the parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getRelationWith'}"
+```
+> result => blueCube
+
+- ***getRelatedWith*** will give you all individuals having a property pointing to the given individual in the parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'blueCube', action: 'getRelatedWith'}"
+```
+> result => greenCube
+
+- ***getUp*** will give you all the above classes the given individual in the parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getUp'}"
+```
+> result => activity affair attribute color cube entity green inanimate nonLiving object vitality 
 
 [**<- Back home**](https://github.com/sarthou/ontologenius/wiki)
