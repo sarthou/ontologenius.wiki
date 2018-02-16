@@ -1,6 +1,8 @@
 You can do a [**class**](https://github.com/sarthou/ontologenius/wiki/Exploration#class-exploration), [**property**](https://github.com/sarthou/ontologenius/wiki/Exploration#property-exploration) or [**individual**](https://github.com/sarthou/ontologenius/wiki/Exploration#individual-exploration) exploration to check which has been loaded and perform a quick debug.
 You can also use it in your code for basic reasoning.
 
+Don't forget to close the ontology before doing any test  : `rosservice call /ontoloGenius/actions "{param: '', action: 'close'}"`
+
 ## Class exploration
 
 Ontologenius allow a tri-directonnal class exploration throw the service `/ontoloGenius/class`.
@@ -83,7 +85,7 @@ $ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getRelatio
 ```sh
 $ rosservice call /ontoloGenius/individual "{param: 'isOn', action: 'getRelatedFrom'}"
 ```
-> result => blueCube greenCube 
+> result => blueCube cube1 greenCube 
 
 - ***getRelationOn*** will give you all the properties going to the given individual in the parameter
 ```sh
@@ -107,7 +109,7 @@ $ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getRelatio
 ```sh
 $ rosservice call /ontoloGenius/individual "{param: 'blueCube', action: 'getRelatedWith'}"
 ```
-> result => greenCube
+> result => cube1 greenCube
 
 - ***getUp*** will give you all the above classes the given individual in the parameter
 ```sh
