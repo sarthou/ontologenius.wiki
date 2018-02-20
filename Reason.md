@@ -39,7 +39,7 @@ The difference between the two functions is when they will be called. The **preR
 std::string getName();
 std::string getDesciption();
 ```
-These two functions are pure virtual and must be defined in your class. They just give textual information about your plugin. Attention, the name of the plugin is used as the identifier of the plugin so must be unique.
+These two functions are pure virtual and must be defined in your class. They just give textual information about your plugin.
 
 # Add your arguer
 
@@ -48,3 +48,14 @@ To add the plugin, we use the [pluginlib](http://wiki.ros.org/pluginlib) of ROS 
 As soon your plugin is registered and compiled, it will be automatically load when you launch the ontoloGenius launch file but will not be activated !
 
 # Activate some arguers
+
+For now, you can activate and deactivate plugins with *rosservice* : 
+```sh
+rosservice call /ontoloGenius/arguer "{param: 'ArguerNone', action: 'deactivate'}"
+rosservice call /ontoloGenius/arguer "{param: 'ArguerNone', action: 'activate'}"
+```
+
+If you want a list of all available plugins, you can list them with the following command:
+```sh
+rosservice call /ontoloGenius/arguer "{param: '', action: 'list'}"
+```
