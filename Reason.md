@@ -5,7 +5,7 @@ One of the goals of ontologies is to reason about them to extract more informati
 You will find an example plugin in the folder arguer/plugins in each source and include folders. This example is called `ArguerNone` and as its name suggests, it does not do anything ...
 
 Each new plugin should look at least like this:
-```
+```cpp
 class ArguerNone : public ArguerInterface
 {
 public:
@@ -23,7 +23,28 @@ private:
 
 Let's look at a couple of lines in a bit more detail.
 
-```
+```cpp
 class ArguerNone : public ArguerInterface
 ```
-**ArguerInterface** is the plugin interface you must inherit. This interface defines some functions that you can (or must) define.
+**ArguerInterface** is the plugin interface you must inherit. This interface defines some functions that you can (or must) define. ArguerInterface also provides a pointer to the **Ontology** class named **ontology_**.
+
+```cpp
+void preReason();
+void postReason();
+```
+These two functions are those where you can put your reasoning algorithms. You do not have to define both functions, only one can be enough.  
+The difference between the two functions is when they will be called. The **preReason** will be called just BEFORE an ontology query while the **postReason** will be called right AFTER an ontology data update.
+
+```cpp
+std::string getName();
+std::string getDesciption();
+```
+These two functions are pure virtual and must be defined in your class. They just give textual information about your plugin. Attention, the name of the plugin is used as the identifier of the plugin so must be unique.
+
+# Add your arguer
+
+To add the plugin, we use the [pluginlib](http://wiki.ros.org/pluginlib) of ROS so we suggest you to follow the [tutorial](http://wiki.ros.org/pluginlib/Tutorials/Writing%20and%20Using%20a%20Simple%20Plugin).
+
+As soon your plugin is registered and compiled, it will be automatically load when you launch the ontoloGenius launch file but will not be activated !
+
+# Activate some arguers
