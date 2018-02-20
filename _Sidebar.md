@@ -8,4 +8,6 @@
 
 [**4. Exploration**](https://github.com/sarthou/ontologenius/wiki/Exploration)
 
-[**5. Programming**](https://github.com/sarthou/ontologenius/wiki/Programming)
+[**5. Reason**](https://github.com/sarthou/ontologenius/wiki/Reason)
+
+[**6. Programming**](https://github.com/sarthou/ontologenius/wiki/Programming)
