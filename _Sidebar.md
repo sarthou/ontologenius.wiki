@@ -11,3 +11,5 @@
 [**5. Reason**](https://github.com/sarthou/ontologenius/wiki/Reason)
 
 [**6. Programming**](https://github.com/sarthou/ontologenius/wiki/Programming)
+
+[**7. OntoloGUI**](https://github.com/sarthou/ontologenius/wiki/ontoloGUI)
