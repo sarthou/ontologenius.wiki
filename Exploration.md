@@ -121,6 +121,20 @@ $ rosservice call /ontoloGenius/individual "{param: 'blueCube', action: 'getRela
 ```
 > result => cube1 greenCube
 
+- ***getOn*** will give you all the individuals pointed by the property given in the parameter and applied to the given individual in the parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'blueCube:isOn', action: 'getOn'}"
+```
+Here we asked for all the individuals that 'isOn' 'blueCube'
+> result => redCube
+
+- ***getFrom*** will give you all the individuals having the given property in the parameter and pointing to the given individual in the parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'blueCube:isOn', action: 'getFrom'}"
+```
+Here we asked all the individuals for whom 'blueCube' 'isOn' them
+> result => cube1 greenCube 
+
 - ***getUp*** will give you all the above classes the given individual in the parameter
 ```sh
 $ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getUp'}"
