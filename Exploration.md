@@ -141,4 +141,18 @@ $ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getUp'}"
 ```
 > result => activity affair attribute color cube entity green inanimate nonLiving object vitality 
 
+- ** select ** is an option that allows you to make a first selection before returning the result. This option can be used with all previous functions. You select in the normal result of the function only the words of the same class as the given parameter.
+The use is as follows:
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'object=cube1', action: 'select:getUp'}"
+```
+> result => affair object   
+> Here, the select option can be useful to test if cube1 is an object, because if it does not, the result should be empty.
+or
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'object=blueCube:isOn', action: 'select:getFrom'}"
+```
+> result => cube1 greenCube  
+> Here, the select option can be useful for only getting individuals who are objects. All others will be deleted.
+
 [**<- Back home**](https://github.com/sarthou/ontologenius/wiki)
