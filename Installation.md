@@ -24,6 +24,7 @@ $ python setup.py install --prefix=~/catkin_ws/devel
 $ mkdir ~/catkin_ws/devel/lib/python2.7/site-packages
 ```
 
+## Troubles
 
 If you have the following error :
 
