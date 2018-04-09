@@ -24,4 +24,20 @@ $ python setup.py install --prefix=~/catkin_ws/devel
 $ mkdir ~/catkin_ws/devel/lib/python2.7/site-packages
 ```
 
+
+If you have the following error :
+
+```
+ Could not find a package configuration file provided by "qt_build" with any of the following names:
+
+    qt_buildConfig.cmake
+    qt_build-config.cmake
+```
+
+You just have to install qt-build:
+```
+$ sudo apt-get install ros-kinetic-qt-build
+```
+
+
 [**<- Back home**](https://github.com/sarthou/ontologenius/wiki)
