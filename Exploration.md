@@ -135,13 +135,20 @@ $ rosservice call /ontoloGenius/individual "{param: 'blueCube:isOn', action: 'ge
 Here we asked all the individuals for whom 'blueCube' 'isOn' them
 > result => cube1 greenCube 
 
+- ***getWith*** will give you all the properties linking the two individuals given in the parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'blueCube:greenCube', action: 'getWith'}"
+```
+Here we asked all the properties for whom 'blueCube' is relqted to 'greenCube'
+> result => isOn
+
 - ***getUp*** will give you all the above classes the given individual in the parameter
 ```sh
 $ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getUp'}"
 ```
 > result => activity affair attribute color cube entity green inanimate nonLiving object vitality 
 
-- ** select ** is an option that allows you to make a first selection before returning the result. This option can be used with all previous functions. You select in the normal result of the function only the words of the same class as the given parameter.
+- **select** is an option that allows you to make a first selection before returning the result. This option can be used with all previous functions. You select in the normal result of the function only the words of the same class as the given parameter.
 The use is as follows:
 ```sh
 $ rosservice call /ontoloGenius/individual "{param: 'object=cube1', action: 'select:getUp'}"
