@@ -17,6 +17,8 @@ public:
 
   std::string getName();
   std::string getDesciption();
+
+  bool defaultAvtive() {return false;}
 private:
 };
 ```
@@ -40,6 +42,11 @@ std::string getName();
 std::string getDesciption();
 ```
 These two functions are pure virtual and must be defined in your class. They just give textual information about your plugin.
+
+```cpp
+bool defaultAvtive() {return false;}
+```
+With this line, you can choose whether the arguer should be enabled or whether it is enabled by default. If you do not put this function, the arguer will not be activated.
 
 # Add your arguer
 
