@@ -1,5 +1,3 @@
-## Class exploration
-
 Ontologenius allow a tri-directonnal class exploration throw the service `/ontoloGenius/class`.
 
 - ***getDown*** will give you all classes below the one given in the parameter
