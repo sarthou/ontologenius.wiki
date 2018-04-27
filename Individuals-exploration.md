@@ -5,6 +5,8 @@ Ontologenius allow a multi-directonnal individual exploration throw the service 
 <img src="https://raw.githubusercontent.com/sarthou/ontologenius/master/img/individuals_accessors.png" width="350">
 </p>
 
+# Individual description
+
 - ***getSame*** will give you all the individuals that are defined as being identical to the one given in the parameter
 ```sh
 $ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getSame'}"
@@ -16,6 +18,32 @@ $ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getSame'}"
 $ rosservice call /ontoloGenius/individual "{param: 'blueCube', action: 'getDistincts'}"
 ```
 > result => cube1 greenCube 
+
+- ***getUp*** will give you all the above classes the given individual in the parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getUp'}"
+```
+> result => activity affair attribute color cube entity green inanimate nonLiving object vitality 
+
+- ***getName*** will give you the label of the individual given in parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getName'}"
+```
+> result => cube 
+
+- ***find*** will give you all the individuals with the label given in the parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'cube', action: 'find'}"
+```
+> result => cube1 
+
+- ***getType*** will give you all the individuals of the type of the given class in the parameter
+```sh
+$ rosservice call /ontoloGenius/individual "{param: 'box', action: 'getType'}"
+```
+> result => big_box mini_box
+
+# Individual relations
 
 - ***getRelationFrom*** will give you all the properties applied to the individual given in the parameter
 ```sh
@@ -53,6 +81,8 @@ $ rosservice call /ontoloGenius/individual "{param: 'blueCube', action: 'getRela
 ```
 > result => cube1 greenCube
 
+# Complex relations
+
 - ***getOn*** will give you all the individuals pointed by the property given in the parameter and applied to the given individual in the parameter
 ```sh
 $ rosservice call /ontoloGenius/individual "{param: 'blueCube:isOn', action: 'getOn'}"
@@ -74,11 +104,7 @@ $ rosservice call /ontoloGenius/individual "{param: 'blueCube:greenCube', action
 Here we asked all the properties for whom 'blueCube' is relqted to 'greenCube'
 > result => isOn
 
-- ***getUp*** will give you all the above classes the given individual in the parameter
-```sh
-$ rosservice call /ontoloGenius/individual "{param: 'cube1', action: 'getUp'}"
-```
-> result => activity affair attribute color cube entity green inanimate nonLiving object vitality 
+# Query options
 
 - **select** is an option that allows you to make a first selection before returning the result. This option can be used with all previous functions. You select in the normal result of the function only the words of the same class as the given parameter.
 The use is as follows:
