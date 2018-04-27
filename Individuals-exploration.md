@@ -112,7 +112,8 @@ The use is as follows:
 $ rosservice call /ontoloGenius/individual "{param: 'object=cube1', action: 'select:getUp'}"
 ```
 > result => affair object   
-> Here, the select option can be useful to test if cube1 is an object, because if it does not, the result should be empty.
+> Here, the select option can be useful to test if cube1 is an object, because if it does not, the result should be empty.  
+
 or
 ```sh
 $ rosservice call /ontoloGenius/individual "{param: 'object=blueCube:isOn', action: 'select:getFrom'}"
