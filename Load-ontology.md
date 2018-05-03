@@ -70,10 +70,11 @@ Once you have loaded an ontology, you should see a tree like this one:
 ```
 
 Once you have closed your ontology, ontoloGenius will check the global ontology for errors.
-if Every things is good, you should see the two lines above : 
+if Every things is good, you should see the three lines above : 
 ```
 Succeed class analysis : 4 classes analyzed
-Succeed property analysis : 0 properties analyzed
+Succeed object property analysis : 0 object properties analyzed
+Succeed data property analysis : 0 data properties analyzed
 ```
 
 Otherwise, ontoloGenius will try to tell you the origin of the problems.
