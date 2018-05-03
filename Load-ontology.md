@@ -47,8 +47,8 @@ Once you have loaded an ontology, you should see a tree like this one:
 /folder/property.owl
 ************************************
 + sub       | > domain  | @ language
-- disjoint  | < range   |
-/ inverse   | * type    |
+- disjoint  | < range   | . chain axiom
+/ inverse   | * type    | 
 ************************************
 ├── Class
 │   ├──absolute
@@ -64,7 +64,8 @@ Once you have loaded an ontology, you should see a tree like this one:
 │   │   ├── +reference
 │   │   ├── @fr : relatif
 ├── Description
-├── Property
+├── Object property
+├── Data property
 └── 4 readed ! -------------------- 
 ```
 
