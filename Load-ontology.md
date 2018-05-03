@@ -81,8 +81,8 @@ Otherwise, ontoloGenius will try to tell you the origin of the problems.
 After the verification is done, and only after that, all the individuals will be loaded from all the files and URIs that you used before.
 ```
 ************************************
-+ sub        | = same
-^ related    | @ language
++ sub        | = same       | - distinct
+^ related    | # data type  | @ language
 ************************************
 /folder/property.owl
 ├── Individuals
@@ -102,7 +102,6 @@ After the verification is done, and only after that, all the individuals will be
 │   │   ├── +cube
 │   │   ├── +red
 ├── Description
-
 └── 8 readed ! 
 ```
 
