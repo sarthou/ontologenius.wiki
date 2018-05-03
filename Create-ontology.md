@@ -32,13 +32,22 @@ Class and subClassOf are supported in this format :
 </owl:Class>
 ```
 
-### Property
+### Object property
 
 ObjectProperty and subPropertyOf are supported in this format : 
 ```
 <owl:ObjectProperty rdf:about="http://www.semanticweb.org/positionProperty#isAt">
         <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/positionProperty#isPositioned"/>
 </owl:ObjectProperty>
+```
+
+### Data property
+
+DatatypeProperty and subPropertyOf are supported in this format : 
+```
+<owl:DatatypeProperty rdf:about="http://www.semanticweb.org/positionProperty#objectHave3Dposition">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/positionProperty#have3Dposition"/>
+</owl:DatatypeProperty>
 ```
 
 ### Distjonction
@@ -82,7 +91,7 @@ Domain and Range are supported in this format for properties :
 
 ### Inverse
 
-inverseOf is supported in properties with this format : 
+inverseOf is supported in objects properties with this format : 
 ```
 <owl:ObjectProperty rdf:about="http://www.semanticweb.org/positionProperty#isBehind">
         <owl:inverseOf rdf:resource="http://www.semanticweb.org/positionProperty#isFront"/>
@@ -105,6 +114,18 @@ You can write it with this format ;
 <owl:ObjectProperty rdf:about="http://www.semanticweb.org/positionProperty#isBehind">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+</owl:ObjectProperty>
+```
+
+### Chain axioms
+
+propertyChainAxiom is supported in objects properties with this format : 
+```
+<owl:ObjectProperty rdf:about="http://www.semanticweb.org/positionProperty#isIn">
+     <owl:propertyChainAxiom rdf:parseType="Collection">
+         <rdf:Description rdf:about="http://www.semanticweb.org/positionProperty#isOn"/>
+         <rdf:Description rdf:about="http://www.semanticweb.org/positionProperty#isIn"/>
+     </owl:propertyChainAxiom>
 </owl:ObjectProperty>
 ```
 
