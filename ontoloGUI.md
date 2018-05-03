@@ -19,11 +19,9 @@ Once every things has been started, you will have to close the ontology. You can
 
 ## Exploration
 
-The first three tabs are respectively dedicated to the exploration of classes, properties and individuals. On each tab you will find several buttons to query ontoloGenius. To know the meaning of each request, simply hover your mouse over the corresponding button.
+The first four tabs are respectively dedicated to the exploration of classes, object properties, data properties and individuals. On each tab you will find several buttons to query ontoloGenius. To know the meaning of each request, simply hover your mouse over the corresponding button.
 
 Each request requires a parameter on which the request will be applied. If the parameter is unknown by your ontology, you will have no answer.
-
-> The selection option for individuals is not available at this time.
 
 ## Manage your arguers
 
