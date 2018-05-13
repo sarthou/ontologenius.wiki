@@ -13,7 +13,7 @@ $ catkin_make
 
 You will need the requests package. You can install it in the catkin_ws:
 ```sh
-$ git clone git://github.com/kennethreitz/requests.git
+$ git clone https://github.com/kennethreitz/requests.git
 $ export PYTHONPATH=~/catkin_ws/devel/lib/python2.7/site-packages:$PYTHONPATH
 $ cd requests
 $ python setup.py install --prefix=~/catkin_ws/devel
