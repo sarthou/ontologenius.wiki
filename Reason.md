@@ -58,11 +58,11 @@ As soon your plugin is registered and compiled, it will be automatically load wh
 
 For now, you can activate and deactivate plugins with *rosservice* : 
 ```sh
-$ rosservice call /ontoloGenius/arguer "{param: 'ArguerNone', action: 'deactivate'}"
-$ rosservice call /ontoloGenius/arguer "{param: 'ArguerNone', action: 'activate'}"
+$ rosservice call /ontologenius/arguer "{param: 'ArguerNone', action: 'deactivate'}"
+$ rosservice call /ontologenius/arguer "{param: 'ArguerNone', action: 'activate'}"
 ```
 
 If you want a list of all available plugins, you can list them with the following command:
 ```sh
-$ rosservice call /ontoloGenius/arguer "{param: '', action: 'list'}"
+$ rosservice call /ontologenius/arguer "{param: '', action: 'list'}"
 ```
