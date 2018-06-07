@@ -7,18 +7,18 @@ Note that ontologenius must be started with a launcher to set all arguments such
 We suggest overloading the available launch files for easier use.
 
 ```sh
-$ roslaunch ontologenius  ontologenius.launch
+$ roslaunch ontologenius ontologenius.launch
 ```
 
 **OR**
 
 ```sh
-$ roslaunch ontologenius  ontologenius_full.launch
+$ roslaunch ontologenius ontologenius_full.launch
 ```
 
 ***
 
 You can also start the graphical user interface ontoloGUI alone : 
 ```sh
-$ rosrun ontologenius  ontoloGUI
+$ rosrun ontologenius ontoloGUI
 ```
