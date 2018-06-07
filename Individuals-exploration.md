@@ -25,18 +25,6 @@ $ rosservice call /ontologenius/individual "{param: 'cube1', action: 'getUp'}"
 ```
 > result => activity affair attribute color cube entity green inanimate nonLiving object vitality 
 
-- ***getName*** will give you the label of the individual given in parameter
-```sh
-$ rosservice call /ontologenius/individual "{param: 'cube1', action: 'getName'}"
-```
-> result => cube 
-
-- ***find*** will give you all the individuals with the label given in the parameter
-```sh
-$ rosservice call /ontologenius/individual "{param: 'cube', action: 'find'}"
-```
-> result => cube1 
-
 - ***getType*** will give you all the individuals of the type of the given class in the parameter
 ```sh
 $ rosservice call /ontologenius/individual "{param: 'box', action: 'getType'}"
