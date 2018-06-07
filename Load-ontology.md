@@ -26,17 +26,17 @@ This node is able to load different ontologies and link them automatically.
 
 - Add the ontologies from internet:
 ```sh
-$ rosservice call /ontoloGenius/actions "{param: 'https://raw.githubusercontent.com/sarthou/ontologenius/master/files/attribute.owl', action: 'add' }"
+$ rosservice call /ontologenius/actions "{param: 'https://raw.githubusercontent.com/sarthou/ontologenius/master/files/attribute.owl', action: 'add' }"
 ```
 
 - When you have loaded all the desired ontologies, you must close it to link all the entities:
 ```sh
-$ rosservice call /ontoloGenius/actions "{param: '', action: 'close'}"
+$ rosservice call /ontologenius/actions "{param: '', action: 'close'}"
 ```
 
 - If you want to erase everything you have previously loaded, call:
 ```sh
-$ rosservice call /ontoloGenius/actions "{param: '', action: 'reset'}"
+$ rosservice call /ontologenius/actions "{param: '', action: 'reset'}"
 ```
 > The action will erase ALL ontologies, even those loaded at the launch of the program.
 
