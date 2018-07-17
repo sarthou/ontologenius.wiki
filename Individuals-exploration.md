@@ -2,7 +2,7 @@
 Ontologenius allow a multi-directonnal individual exploration throw the service `/ontologenius/individual`.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/sarthou/ontologenius/master/img/individuals_accessors.png" width="350">
+<img src="https://raw.githubusercontent.com/sarthou/ontologenius/master/docs/img/individuals_accessors.png" width="350">
 </p>
 
 # Individual description
