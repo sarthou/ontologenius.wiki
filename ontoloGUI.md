@@ -1,7 +1,7 @@
 To test the ontoloGenius program and explore your ontologies easily, we have developed a simple graphical interface to quickly query ontoloGenius.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/sarthou/ontologenius/master/img/ontoloGUI.png">
+<img src="https://raw.githubusercontent.com/sarthou/ontologenius/master/docs/img/ontoloGUI.png">
 </p>
 
 ## Launch ontoloGUI
