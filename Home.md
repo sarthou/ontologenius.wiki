@@ -31,6 +31,6 @@ With these changes and with a local and more powerful reasoner, the ultimate goa
 
 [**6. Reason**](https://github.com/sarthou/ontologenius/wiki/Reason)
 
-[**7. Programming**](https://github.com/sarthou/ontologenius/wiki/Programming)
+[**7. Program with ontoloGenius**](https://github.com/sarthou/ontologenius/wiki/Program-with-ontoloGenius)
 
 [**8. OntoloGUI**](https://github.com/sarthou/ontologenius/wiki/ontoloGUI)
