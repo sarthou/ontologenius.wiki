@@ -1,5 +1,13 @@
 One of the goals of ontologies is to reason about them to extract more information than what is described. To enable this, ontoloGenius offers a ROS-based plugin system that allows you to develop your own reasoners and choose the types of reasoners you need.
 
+# Existing arguers
+
+By default, Ontologenius purpose four arguers:
+ - ArguerChain : This arguer resolve the properties chains axioms.
+ - ArguerInverseOf : This arguer creates the inverse properties for each individual.
+ - ArguerSymetric : This arguer creates the symetric properties for each individual.
+ - ArguerDictionary : This arguer creates several alternative dictionaries to avoid too many restrictive labels.
+
 # Create your arguer
 
 You will find an example plugin in the folder arguer/plugins in each source and include folders. This example is called `ArguerNone` and as its name suggests, it does not do anything ...
