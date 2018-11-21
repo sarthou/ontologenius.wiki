@@ -1,5 +1,7 @@
 To allow you to easily develop programs around ontoloGenius, we offer a library. This library is already optimized to provide you all the necessary functions to interogate ontoloGenius with a response time of the order of 0.1 ms.
 
+> This library is only available for C++
+
 All header files and therefore functions prototypes can be found [**here**](https://github.com/sarthou/ontologenius/tree/master/include/ontoloGenius/utility).
 
 ## Link ontologenius library
@@ -47,6 +49,6 @@ In your cpp file, include :
 #include "ontoloGenius/utility/OntologyManipulator.h"
 ```
 Then you can instantiate a `OntologyManipulator`.
-A OntologyManipulator contains an `IndividualClient`, an` ObjectPropertyClient`, a `DataPropertyClient` and a` ClassClient`.
+A OntologyManipulator contains an `IndividualClient`, an `ObjectPropertyClient`, a `DataPropertyClient` a` ClassClient` and a `ArguerClient`.
 
 To ensure complete optimization of the OntologyManipulator, instantiate it once for the duration of your program.
