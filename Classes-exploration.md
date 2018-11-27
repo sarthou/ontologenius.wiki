@@ -24,7 +24,7 @@ $ rosservice call /ontologenius/class "{param: 'human', action: 'getDisjoint'}"
 Because ontoloGenius allows you to assign class properties, we have the following nine relationship exploration actions.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/sarthou/ontologenius/master/docs/img/individuals_accessors.png" width="350">
+<img src="https://raw.githubusercontent.com/sarthou/ontologenius/master/docs/img/classes_accessors.png" width="350">
 </p>
 
 ## Basic relations
