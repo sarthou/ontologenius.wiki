@@ -7,6 +7,7 @@ By default, Ontologenius purpose four arguers:
  - ArguerInverseOf : This arguer creates the inverse properties for each individual.
  - ArguerSymetric : This arguer creates the symetric properties for each individual.
  - ArguerDictionary : This arguer creates several alternative dictionaries to avoid too many restrictive labels.
+ - ArguerGeneralize : This arguer aims to infer new knowledge by generalizing explicit relationships between concepts.
 
 # Create your arguer
 
