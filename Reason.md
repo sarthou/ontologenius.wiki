@@ -38,7 +38,7 @@ Let's look at a couple of lines in a bit more detail.
 ```cpp
 class ArguerNone : public ArguerInterface
 ```
-**ArguerInterface** is the plugin interface you must inherit. This interface defines some functions that you can (or must) define. ArguerInterface also provides a pointer to the **Ontology** class named **ontology_**.
+**ArguerInterface** is the plugin interface you must inherit. This interface defines some functions that you can (or must) define. ArguerInterface also provides a pointer to the **Ontology** class named **ontology_**. Moreover, thanks to the ArguerInterface, each arguer has a variable named **notifications_** been a vector of string (`std::vector<std::string> notifications_`). With this you can send notifications that you want the user to know.
 
 ```cpp
 void preReason();
@@ -59,8 +59,6 @@ These two functions are pure virtual and must be defined in your class. They jus
 bool defaultAvtive() {return false;}
 ```
 With this line, you can choose whether the arguer should be enabled or whether it is enabled by default. If you do not put this function, the arguer will not be activated.
-
-Moreover, each arguer has a variable named `notifications_` been a vector of string (`std::vector<std::string> notifications_`). With this you can send notifications that you want the user to know.
 
 # Add your arguer
 
