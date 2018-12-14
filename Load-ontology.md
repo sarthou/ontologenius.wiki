@@ -40,6 +40,8 @@ $ rosservice call /ontologenius/actions "{param: '', action: 'reset'}"
 ```
 > The action will erase ALL ontologies, even those loaded at the launch of the program.
 
+**Take a look at the [programming part](https://github.com/sarthou/ontologenius/wiki/Program-with-ontoloGenius) so you can easily use it in your own software.**
+
 ### After loading
 
 Once you have loaded an ontology, you should see a tree like this one: 
