@@ -7,6 +7,8 @@ Don't forget to close the ontology before doing any test  : `rosservice call /on
  - [**Properties exploration**](https://github.com/sarthou/ontologenius/wiki/Properties-exploration)
  - [**Individuals exploration**](https://github.com/sarthou/ontologenius/wiki/Individuals-exploration)
 
+**For all the exploration part, take a look at the [programming part](https://github.com/sarthou/ontologenius/wiki/Program-with-ontoloGenius) so you can easily use it in your own software.**
+
 ***
 
 You will have four services to explore the semantic knowledge base:
