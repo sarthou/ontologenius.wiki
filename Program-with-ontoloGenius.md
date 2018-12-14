@@ -19,7 +19,7 @@ In your CMakeLists.txt :
 find_package(catkin REQUIRED COMPONENTS
   ontologenius
 )
-find_package(ontologenius 0.1.3 REQUIRED)
+find_package(ontologenius 0.1.6 REQUIRED)
 
 ...
 
@@ -50,5 +50,6 @@ In your cpp file, include :
 ```
 Then you can instantiate a `OntologyManipulator`.
 A OntologyManipulator contains an `IndividualClient`, an `ObjectPropertyClient`, a `DataPropertyClient` a` ClassClient` and a `ArguerClient`.
+A OntologyManipulator also contain a publisher (`FeederPublisher`) to feed the system with new knowledge.
 
 To ensure complete optimization of the OntologyManipulator, instantiate it once for the duration of your program.
