@@ -79,6 +79,8 @@ If you want a list of all available plugins, you can list them with the followin
 $ rosservice call /ontologenius/arguer "{param: '', action: 'list'}"
 ```
 
+**Take a look at the [programming part](https://github.com/sarthou/ontologenius/wiki/Program-with-ontoloGenius) so you can easily use it in your own software.**
+
 # Listen to the arguers notifications
 
 All notifications of the arguments are published with a period of 100 hz and therefore do not guarantee any real-time constraints.
