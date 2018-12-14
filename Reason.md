@@ -23,6 +23,7 @@ public:
 
   void preReason();
   void postReason();
+  void periodicReason();
 
   std::string getName();
   std::string getDesciption();
@@ -42,9 +43,11 @@ class ArguerNone : public ArguerInterface
 ```cpp
 void preReason();
 void postReason();
+void periodicReason();
 ```
-These two functions are those where you can put your reasoning algorithms. You do not have to define both functions, only one can be enough.  
+These three functions are those where you can put your reasoning algorithms. You do not need to define the three functions, only one is enough.
 The difference between the two functions is when they will be called. The **preReason** will be called just BEFORE an ontology query while the **postReason** will be called right AFTER an ontology data update.
+The **periodicReason** is for its part, calls with a period 100hz, whether there are changes in the knowledge base or not.
 
 ```cpp
 std::string getName();
@@ -56,6 +59,8 @@ These two functions are pure virtual and must be defined in your class. They jus
 bool defaultAvtive() {return false;}
 ```
 With this line, you can choose whether the arguer should be enabled or whether it is enabled by default. If you do not put this function, the arguer will not be activated.
+
+Moreover, each arguer has a variable named `notifications_` been a vector of string (`std::vector<std::string> notifications_`). With this you can send notifications that you want the user to know.
 
 # Add your arguer
 
@@ -75,3 +80,9 @@ If you want a list of all available plugins, you can list them with the followin
 ```sh
 $ rosservice call /ontologenius/arguer "{param: '', action: 'list'}"
 ```
+
+# Listen to the arguers notifications
+
+All notifications of the arguments are published with a period of 100 hz and therefore do not guarantee any real-time constraints.
+
+To get the notifications, you  need to create a ROS subscriber to the topic `ontologenius/arguer_notifications` with messages of type `std_msgs::String`.
