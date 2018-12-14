@@ -28,6 +28,7 @@ or
 [TAG]concept_id|isA|inherited_concept_id
 ```
 > The concept or concept inherited must be already known to the system. If one of them is unknown, it will be automatically created.
+
 > Work for classes, individuals, data properties and object properties.
 
  - Add or remove a language
@@ -35,6 +36,7 @@ or
 [TAG]concept_id|@lang|name
 ```
 > The concept must be already known to the system.
+
 > Work for classes, individuals, data properties and object properties.
 
  - Apply or delete an object property
@@ -42,6 +44,7 @@ or
 [TAG]concept_id|property_id|concept_2_id
 ```
 > The concept or concept_2 must be already known to the system. If one of them is unknown, it will be automatically created. If the property is unknown, it will be automatically created.
+
 > Work for classes and individuals.
 
  - Apply or delete an data property
@@ -49,4 +52,9 @@ or
 [TAG]concept_id|property_id|type:value
 ```
 > The concept must be already known to the system. If the property is unknown, it will be automatically created.
+
 > Work for classes and individuals.
+
+## Be aware of the mistake
+
+In case of error, ontologenius will notify it on the topic `ontologenius/feeder_notifications`. To get the notifications, you need to create a ROS subscriber to the topic ontologenius/feeder_notifications with messages of type std_msgs::String.
