@@ -6,14 +6,14 @@ To test the ontoloGenius program and explore your ontologies easily, we have dev
 
 ## Launch ontoloGUI
 
-Nothing easier : 
+Nothing easier :
 ```
 $ rosrun ontologenius ontoloGUI
 ```
 
 > As long as the onoloGenius program is not started, the ontoloGUI will not be completely started. This is normal !
 
-Once every things has been started, you will have to close the ontology. You can do that with the button on the left bottom. 
+Once every things has been started, you will have to close the ontology. You can do that with the button on the left bottom.
 
 > If you do not close the ontology, you will not be able to query the ontology.
 
@@ -25,6 +25,12 @@ Each request requires a parameter on which the request will be applied. If the p
 
 ## Manage your reasoners
 
-On the last tab, you will have a checkbox for each plugin to argue found on the workspace. To know the meaning of each reasoner, simply hover your mouse over the corresponding checkbox.
+On this tab, you will have a checkbox for each plugin to argue found on the workspace. To know the meaning of each reasoner, simply hover your mouse over the corresponding checkbox.
 
 To activate a pitch, check the box and uncheck to disable it.
+
+## Manage your ontologies
+
+This last tab is usable only when you use ontologenius with multi mode.
+
+With this tab, you can create and delete new ontologies and study the differences in knowledge between them.

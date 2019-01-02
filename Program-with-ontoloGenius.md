@@ -6,7 +6,7 @@ All header files and therefore functions prototypes can be found [**here**](http
 
 ## Link ontologenius library
 
-In your package.xml : 
+In your package.xml :
 ```
   <build_depend>ontologenius</build_depend>
   <build_export_depend>ontologenius</build_export_depend>
@@ -14,7 +14,7 @@ In your package.xml :
 ```
 > For package.xml in format 2
 
-In your CMakeLists.txt : 
+In your CMakeLists.txt :
 ```
 find_package(catkin REQUIRED COMPONENTS
   ontologenius
@@ -24,7 +24,7 @@ find_package(ontologenius 0.1.6 REQUIRED)
 ...
 
 catkin_package(
-  CATKIN_DEPENDS ontologenius 
+  CATKIN_DEPENDS ontologenius
 )
 
 ...
@@ -53,3 +53,8 @@ A OntologyManipulator contains an `IndividualClient`, an `ObjectPropertyClient`,
 A OntologyManipulator also contain a publisher (`FeederPublisher`) to feed the system with new knowledge.
 
 To ensure complete optimization of the OntologyManipulator, instantiate it once for the duration of your program.
+
+To use ontologenius with multiple ontologies, you can use an `OntologiesManipulator` that allows you to create multiple instances of OntologyManipulator dynamically. To do this, include:
+```
+#include "ontoloGenius/utility/OntologiesManipulator.h"
+```
