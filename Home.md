@@ -3,7 +3,7 @@
 Ontologenius is a project that aims to read ontologies and link them together to allow you to interoperate them.
 
 ```
-- Okay, your project is nice but there is already a standardization in this area 
+- Okay, your project is nice but there is already a standardization in this area
   and there is a lot of language that can interoperate with ontologies ...
 - Yes I know but my project is different! I will explain to you ...
 ```
@@ -33,6 +33,8 @@ With these changes and with a local and more powerful reasoner, the ultimate goa
 
 [**7. Reason**](https://github.com/sarthou/ontologenius/wiki/Reason)
 
-[**8. Program with ontoloGenius**](https://github.com/sarthou/ontologenius/wiki/Program-with-ontoloGenius)
+[**8. Use multiple ontologies**](https://github.com/sarthou/ontologenius/wiki/Multiple-ontologies)
 
-[**9. OntoloGUI**](https://github.com/sarthou/ontologenius/wiki/ontoloGUI)
+[**9. Program with ontoloGenius**](https://github.com/sarthou/ontologenius/wiki/Program-with-ontoloGenius)
+
+[**10. OntoloGUI**](https://github.com/sarthou/ontologenius/wiki/ontoloGUI)
