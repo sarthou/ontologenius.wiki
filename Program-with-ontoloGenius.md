@@ -49,7 +49,7 @@ In your cpp file, include :
 #include "ontoloGenius/utility/OntologyManipulator.h"
 ```
 Then you can instantiate a `OntologyManipulator`.
-A OntologyManipulator contains an `IndividualClient`, an `ObjectPropertyClient`, a `DataPropertyClient` a` ClassClient` and a `ArguerClient`.
+A OntologyManipulator contains an `IndividualClient`, an `ObjectPropertyClient`, a `DataPropertyClient` a` ClassClient` and a `ReasonerClient`.
 A OntologyManipulator also contain a publisher (`FeederPublisher`) to feed the system with new knowledge.
 
 To ensure complete optimization of the OntologyManipulator, instantiate it once for the duration of your program.

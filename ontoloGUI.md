@@ -23,8 +23,8 @@ The first four tabs are respectively dedicated to the exploration of classes, ob
 
 Each request requires a parameter on which the request will be applied. If the parameter is unknown by your ontology, you will have no answer.
 
-## Manage your arguers
+## Manage your reasoners
 
-On the last tab, you will have a checkbox for each plugin to argue found on the workspace. To know the meaning of each arguer, simply hover your mouse over the corresponding checkbox.
+On the last tab, you will have a checkbox for each plugin to argue found on the workspace. To know the meaning of each reasoner, simply hover your mouse over the corresponding checkbox.
 
 To activate a pitch, check the box and uncheck to disable it.

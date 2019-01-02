@@ -1,25 +1,25 @@
 One of the goals of ontologies is to reason about them to extract more information than what is described. To enable this, ontoloGenius offers a ROS-based plugin system that allows you to develop your own reasoners and choose the types of reasoners you need.
 
-# Existing arguers
+# Existing reasoners
 
-By default, Ontologenius purpose four arguers:
- - ArguerChain : This arguer resolve the properties chains axioms.
- - ArguerInverseOf : This arguer creates the inverse properties for each individual.
- - ArguerSymetric : This arguer creates the symetric properties for each individual.
- - ArguerDictionary : This arguer creates several alternative dictionaries to avoid too many restrictive labels.
- - ArguerGeneralize : This arguer aims to infer new knowledge by generalizing explicit relationships between concepts.
+By default, Ontologenius purpose four reasoners:
+ - ReasonerChain : This reasoner resolve the properties chains axioms.
+ - ReasonerInverseOf : This reasoner creates the inverse properties for each individual.
+ - ReasonerSymetric : This reasoner creates the symetric properties for each individual.
+ - ReasonerDictionary : This reasoner creates several alternative dictionaries to avoid too many restrictive labels.
+ - ReasonerGeneralize : This reasoner aims to infer new knowledge by generalizing explicit relationships between concepts.
 
-# Create your arguer
+# Create your reasoner
 
-You will find an example plugin in the folder arguer/plugins in each source and include folders. This example is called `ArguerNone` and as its name suggests, it does not do anything ...
+You will find an example plugin in the folder reasoner/plugins in each source and include folders. This example is called `ReasonerNone` and as its name suggests, it does not do anything ...
 
 Each new plugin should look at least like this:
 ```cpp
-class ArguerNone : public ArguerInterface
+class ReasonerNone : public ReasonerInterface
 {
 public:
-  ArguerNone() {}
-  ~ArguerNone() {}
+  ReasonerNone() {}
+  ~ReasonerNone() {}
 
   void preReason();
   void postReason();
@@ -36,9 +36,9 @@ private:
 Let's look at a couple of lines in a bit more detail.
 
 ```cpp
-class ArguerNone : public ArguerInterface
+class ReasonerNone : public ReasonerInterface
 ```
-**ArguerInterface** is the plugin interface you must inherit. This interface defines some functions that you can (or must) define. ArguerInterface also provides a pointer to the **Ontology** class named **ontology_**. Moreover, thanks to the ArguerInterface, each arguer has a variable named **notifications_** been a vector of string (`std::vector<std::string> notifications_`). With this you can send notifications that you want the user to know.
+**ReasonerInterface** is the plugin interface you must inherit. This interface defines some functions that you can (or must) define. ReasonerInterface also provides a pointer to the **Ontology** class named **ontology_**. Moreover, thanks to the ReasonerInterface, each reasoner has a variable named **notifications_** been a vector of string (`std::vector<std::string> notifications_`). With this you can send notifications that you want the user to know.
 
 ```cpp
 void preReason();
@@ -58,31 +58,31 @@ These two functions are pure virtual and must be defined in your class. They jus
 ```cpp
 bool defaultAvtive() {return false;}
 ```
-With this line, you can choose whether the arguer should be enabled or whether it is enabled by default. If you do not put this function, the arguer will not be activated.
+With this line, you can choose whether the reasoner should be enabled or whether it is enabled by default. If you do not put this function, the reasoner will not be activated.
 
-# Add your arguer
+# Add your reasoner
 
 To add the plugin, we use the [pluginlib](http://wiki.ros.org/pluginlib) of ROS so we suggest you to follow the [tutorial](http://wiki.ros.org/pluginlib/Tutorials/Writing%20and%20Using%20a%20Simple%20Plugin).
 
 As soon your plugin is registered and compiled, it will be automatically load when you launch the ontoloGenius launch file but will not be activated !
 
-# Activate some arguers
+# Activate some reasoners
 
 For now, you can activate and deactivate plugins with *rosservice* : 
 ```sh
-$ rosservice call /ontologenius/arguer "{param: 'ArguerNone', action: 'deactivate'}"
-$ rosservice call /ontologenius/arguer "{param: 'ArguerNone', action: 'activate'}"
+$ rosservice call /ontologenius/reasoner "{param: 'ReasonerNone', action: 'deactivate'}"
+$ rosservice call /ontologenius/reasoner "{param: 'ReasonerNone', action: 'activate'}"
 ```
 
 If you want a list of all available plugins, you can list them with the following command:
 ```sh
-$ rosservice call /ontologenius/arguer "{param: '', action: 'list'}"
+$ rosservice call /ontologenius/reasoner "{param: '', action: 'list'}"
 ```
 
 **Take a look at the [programming part](https://github.com/sarthou/ontologenius/wiki/Program-with-ontoloGenius) so you can easily use it in your own software.**
 
-# Listen to the arguers notifications
+# Listen to the reasoners notifications
 
 All notifications of the arguments are published with a period of 100 hz and therefore do not guarantee any real-time constraints.
 
-To get the notifications, you  need to create a ROS subscriber to the topic `ontologenius/arguer_notifications` with messages of type `std_msgs::String`.
+To get the notifications, you  need to create a ROS subscriber to the topic `ontologenius/reasoner_notifications` with messages of type `std_msgs::String`.
