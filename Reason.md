@@ -3,11 +3,12 @@ One of the goals of ontologies is to reason about them to extract more informati
 # Existing reasoners
 
 By default, Ontologenius purpose four reasoners:
- - ReasonerChain : This reasoner resolve the properties chains axioms.
- - ReasonerInverseOf : This reasoner creates the inverse properties for each individual.
- - ReasonerSymetric : This reasoner creates the symetric properties for each individual.
- - ReasonerDictionary : This reasoner creates several alternative dictionaries to avoid too many restrictive labels.
- - ReasonerGeneralize : This reasoner aims to infer new knowledge by generalizing explicit relationships between concepts.
+ - ReasonerChain: This reasoner resolve the properties chains axioms.
+ - ReasonerInverseOf: This reasoner creates the inverse properties for each individual.
+ - ReasonerSymetric: This reasoner creates the symetric properties for each individual.
+ - ReasonerDictionary: This reasoner creates several alternative dictionaries to avoid too many restrictive labels.
+ - ReasonerGeneralize: This reasoner aims to infer new knowledge by generalizing explicit relationships between concepts.
+ - ReasonerRangeDomain: This is an reasoner to deduce new inheritances based on range and domain of properties.
 
 # Create your reasoner
 
